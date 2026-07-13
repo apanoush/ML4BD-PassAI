@@ -1,0 +1,16 @@
+.venv
+*.pyc
+__pycache__
+old
+*/old
+oldgit
+*.egg-info*
+.DS_Store
+.ipynb_checkpoints
+*/.ruff_cache
+
+data/*
+results/*
+notebooks
+docs
+submissions

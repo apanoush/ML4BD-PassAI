@@ -1,0 +1,14 @@
+[parameters]
+# Method to make numerical representation of users
+# Options: "UMAP", "clustering", "full"
+UserRepresentationsMethod = "UMAP"  
+
+# if UserRepresentationsMethod is 'clustering', its number of clusters
+UserRepresentationsClusterNumber = 10  
+
+# if UserRepresentationsMethod is 'UMAP', its output dimension
+UserRepresentationsUmapOutDim = 10    
+
+# Algorithm to cluster these user representations
+# Options: "HDBSCAN", "KMeans"
+ClusterUserRepresentationsAlgorithm = "KMeans"  
